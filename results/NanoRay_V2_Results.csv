@@ -1,0 +1,4 @@
+Model,Parameters,Accuracy,F1-Score,Improvement
+ViT Teacher (Foundation),86M,83.96%,0.8307,-
+MobileNet (Baseline),2.5M,83.29%,0.8236,-
+NanoRay V2 (Distilled),2.5M,84.19%,0.8268,+0.90%

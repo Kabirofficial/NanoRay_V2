@@ -1,0 +1,4 @@
+data/
+models/vit_teacher.pth
+__pycache__/
+.ipynb_checkpoints/
